@@ -42,7 +42,10 @@ jobs:
             # queue depth that timed out before getting scheduled
             # (`ocio-v2.5.1-r1`, June 1: "exceeded max execution
             # time waiting for a runner for 24h0m0s").
-            os: macos-14
+            # macos-14 was retired by GitHub (2026-12: "not supported"); the
+            # script pins CMAKE_OSX_DEPLOYMENT_TARGET 11.0, so the runner's
+            # macOS doesn't raise the minimum.
+            os: macos-15
             script: scripts/build_macos.sh
           - name: windows-x86_64
             os: windows-2022

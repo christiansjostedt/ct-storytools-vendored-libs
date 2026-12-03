@@ -80,7 +80,7 @@ bin/
 |---|---|---|---|
 | `linux-x86_64` | `ubuntu-22.04` host, `quay.io/pypa/manylinux_2_28_x86_64` container (glibc 2.28 — Rocky/RHEL 8+) | gcc-toolset | `scripts/build_linux.sh` |
 | `linux-aarch64` | `ubuntu-22.04-arm` host, `quay.io/pypa/manylinux_2_28_aarch64` container (glibc 2.28 — Rocky/RHEL 8+ aarch64; since r4) | gcc-toolset | `scripts/build_linux.sh` |
-| `macos-universal` | `macos-13` | clang (x86_64 + arm64) | `scripts/build_macos.sh` |
+| `macos-universal` | `macos-15` (minimum macOS 11.0) | clang (x86_64 + arm64) | `scripts/build_macos.sh` |
 | `windows-x86_64` | `windows-2022` | MSVC 2022 | `scripts/build_windows.ps1` |
 
 ## License
